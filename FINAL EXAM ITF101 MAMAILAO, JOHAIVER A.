@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ITF101 Notepad - Mamailao Johaiver A.</title>
+  <style>
+    :root{
+      --bg:#ffd6e0;
+      --card:#fff5f8;
+      --accent:#ffb6c9;
+      --text:#2a2a2a;
+      --muted:#666;
+      --shadow: 0 6px 18px rgba(0,0,0,0.08);
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    html,body{height:100%; margin:0; background:var(--bg); color:var(--text);}
+    .wrap{
+      max-width:820px;
+      margin:36px auto;
+      padding:22px;
+    }
+
+    header{
+      background:linear-gradient(0deg, rgba(255,182,201,0.12), rgba(255,182,201,0.04));
+      border-radius:10px;
+      padding:18px;
+      box-shadow:var(--shadow);
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+
+    .avatar{
+      width:88px;
+      height:88px;
+      background:linear-gradient(135deg,#ffe4ee,#ffecf2);
+      border-radius:10px;
+      flex:0 0 88px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:28px;
+      color:#a33;
+      box-shadow:inset 0 1px 0 rgba(255,255,255,0.6);
+    }
+
+    .student-info h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:0.5px;
+    }
+    .student-info p{
+      margin:6px 0 0 0;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .notepad{
+      margin-top:20px;
+      background:var(--card);
+      border-radius:10px;
+      padding:18px;
+      box-shadow:var(--shadow);
+      line-height:1.45;
+    }
+
+    .section-title{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:12px;
+    }
+
+    .section-title h2{
+      margin:0;
+      font-size:16px;
+    }
+
+    .bio{
+      margin-bottom:12px;
+      background:linear-gradient(90deg, rgba(255,255,255,0.6), rgba(255,255,255,0.2));
+      border-radius:8px;
+      padding:12px;
+    }
+
+    .qa{
+      background:#fff;
+      padding:12px;
+      border-radius:8px;
+    }
+
+    .qa h3{
+      margin:0 0 8px 0;
+      font-size:15px;
+    }
+
+    .qa ol{
+      margin:0;
+      padding-left:18px;
+    }
+
+    .qa li{
+      margin-bottom:10px;
+      font-size:14px;
+    }
+
+    .ans{
+      margin-top:6px;
+      font-weight:600;
+      color:#a3173a;
+      font-size:13px;
+    }
+
+    footer{
+      margin-top:14px;
+      font-size:13px;
+      color:var(--muted);
+      text-align:right;
+    }
+
+    @media (max-width:520px){
+      .wrap{padding:12px}
+      header{flex-direction:column; align-items:flex-start}
+      .avatar{width:72px;height:72px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar" aria-hidden="true">MJ</div>
+      <div class="student-info">
+        <h1>Mamailao Johaiver A.</h1>
+        <p><strong>Course Code:</strong> ITF101</p>
+        <p style="margin-top:8px; font-size:13px;">
+          I'm a hardworking student eager to learn and grow. Passionate about technology and love exploring projects that let me express ideas and creativity.
+        </p>
+      </div>
+    </header>
+
+    <main class="notepad" role="main" aria-labelledby="notepad-title">
+      <div class="section-title">
+        <h2 id="notepad-title">Exam Questions & Answers — ITF101</h2>
+      </div>
+
+      <section class="bio" aria-label="Summary">
+        <strong>Quick summary:</strong>
+        <div style="margin-top:6px; color:var(--muted); font-size:14px;">
+          This notepad contains exam-style questions and the correct answers related to basic networking and web concepts.
+        </div>
+      </section>
+
+      <section class="qa" aria-label="Questions and Answers">
+        <h3>Questions</h3>
+        <ol>
+          <li>
+            <strong>Which of the following best describes a "web browser"?</strong>
+            <div class="ans">Answer: B — A software application for retrieving and displaying web content.</div>
+          </li>
+
+          <li>
+            <strong>In networking, what is the primary purpose of a router?</strong>
+            <div class="ans">Answer: B — To connect multiple networks and direct data traffic between them.</div>
+          </li>
+
+          <li>
+            <strong>What describes the evolution from Web 1.0 to Web 2.0?</strong>
+            <div class="ans">Answer: A — From static data to user-generated content and social media.</div>
+          </li>
+
+          <li>
+            <strong>Which device forwards data packets across computer networks using routing protocols?</strong>
+            <div class="ans">Answer: C — Router.</div>
+          </li>
+
+          <li>
+            <strong>What is a web browser used for?</strong>
+            <div class="ans">Answer: C — It retrieves and displays internet content such as pages, images, and videos.</div>
+          </li>
+        </ol>
+      </section>
+
+      <footer>
+        Need this as PDF or flashcards? I can generate one for you.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
